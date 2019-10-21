@@ -13,7 +13,7 @@ Gitとはバージョン管理ツールです。ディレクトリ内のファ�
 ### Hugoをインストール
 Hugoは静的サイト生成ツール(Static Site Generator)です。Markdown形式の文書をもとに、静的な(コンテンツとして保存されたHTMLを配信する)ウェブサイトを生成することができます。必ず要るわけではありませんが、これがないとプレビューをしながら記事を書いたり、動作を確認しながらテンプレートを編集したりすることができません。
 
-インストールの方法は[こちら](https://gohugo.io/getting-started/quick-start/)を参考にしてください。Homebrew(パッケージ管理ツール)を使うと楽です。
+インストールの方法は[こちら](https://gohugo.io/getting-started/quick-start/)を参考にしてください。macOSをお使いなら、Homebrew(パッケージ管理ツール)を使うと楽です。
 
 ```bash
 brew install hugo
