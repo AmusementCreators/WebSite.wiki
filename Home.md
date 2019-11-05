@@ -26,13 +26,19 @@ Gitとはバージョン管理ツールです。ディレクトリ内のファ�
 ### Hugoをインストール
 Hugoは静的サイト生成ツール(Static Site Generator)です。Markdown形式の文書をもとに、静的な(コンテンツとして保存されたHTMLを配信する)ウェブサイトを生成することができます。必ず要るわけではありませんが、これがないとプレビューをしながら記事を書いたり、動作を確認しながらテンプレートを編集したりすることができません。また、コンバートできない原稿を提出してしまうことにも繋がります。
 
-インストールの方法は[こちら](https://gohugo.io/getting-started/quick-start/)を参考にしてください。macOSをお使いなら、Homebrew(パッケージ管理ツール)を使うと楽です。
+インストールの方法は[こちら](https://gohugo.io/getting-started/installing)を参考にしてください。
+HomebrewやChocolatelyといったパッケージ管理ツールを利用したインストールが簡単です。
 
 ```bash
+# Homebrew, Linuxbrew (macOS, Linux) を使う場合
 brew install hugo
-```
 
-Homebrewを使える状態にしておけば、上記のコマンド一つでHugoのインストールが完了します(Go言語の実行環境などは必要ありません)。
+# Chocolately (Windows) を使う場合
+choco install hugo -confirm 
+
+# Scoop (Windows）を使う場合
+scoop install hugo
+```
 
 ### リポジトリをClone
 それができたら、リポジトリをCloneします。Github上に置かれているサイトの原稿を、手元の(ローカルの、ともいいます)環境にコピーするということです。
@@ -46,7 +52,12 @@ git clone {ForkしたリポジトリのURL}
 ターミナル上でCloneしたリポジトリのディレクトリに移動して、仕上げのコマンドを打ちましょう。
 
 ```bash
-git submodule update --init
+git submodule update --init --recursive
 ```
 
 これでウェブページの生成に用いられているテーマが更新され、(hugoがインストールしてあれば)プレビューが可能な状態になります。
+
+### Hugoを起動
+```bash
+hugo server -D
+```
