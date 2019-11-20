@@ -45,7 +45,9 @@ scoop install hugo
 
 ### リポジトリをClone
 
-それができたら、ForkしたリポジトリをCloneします。Github上に置かれているサイトの原稿を、手元の(ローカルの、ともいいます)環境にコピーするということです。
+それができたら、**Forkしたリポジトリ**をCloneします。Github上に置かれているサイトの原稿を、手元の(ローカルの、ともいいます)環境にコピーするということです。
+
+![clone](https://user-images.githubusercontent.com/8509057/69288421-e3f0c680-0c3c-11ea-94e4-627a53cd9ec1.png)
 
 ```bash
 git clone {ForkしたリポジトリのURL}
