@@ -10,9 +10,6 @@
 
 すでにお持ちであれば問題ありません。
 
-### リポジトリをFork
-[リポジトリ](https://github.com/KaiseiYokoyama/AmCrNewWebSitePrototype)をFork(自分用にコピー)してください。
-
 ### Gitをインストール
 Gitとはバージョン管理ツールです。ディレクトリ内のファイルを任意のタイミングで「セーブ」したり、歴史を分岐させたりすることができます。
 [このページ](https://git-scm.com/book/ja/v1/%E4%BD%BF%E3%81%84%E5%A7%8B%E3%82%81%E3%82%8B-Git%E3%81%AE%E3%82%A4%E3%83%B3%E3%82%B9%E3%83%88%E3%83%BC%E3%83%AB
@@ -39,6 +36,10 @@ choco install hugo -confirm
 # Scoop (Windows）を使う場合
 scoop install hugo
 ```
+
+### リポジトリをFork
+
+[リポジトリ](https://github.com/KaiseiYokoyama/AmCrNewWebSitePrototype)をFork(自分用にコピー)してください。
 
 ### リポジトリをClone
 それができたら、リポジトリをCloneします。Github上に置かれているサイトの原稿を、手元の(ローカルの、ともいいます)環境にコピーするということです。
