@@ -41,6 +41,8 @@ scoop install hugo
 
 [リポジトリ](https://github.com/KaiseiYokoyama/AmCrNewWebSitePrototype)をFork(自分用にコピー)してください。
 
+![fork](https://user-images.githubusercontent.com/8509057/69287951-59f42e00-0c3b-11ea-901b-008784b97bcb.png)
+
 ### リポジトリをClone
 それができたら、リポジトリをCloneします。Github上に置かれているサイトの原稿を、手元の(ローカルの、ともいいます)環境にコピーするということです。
 
