@@ -67,5 +67,7 @@ git submodule update --init --recursive
 
 ### Hugoのプレビューを起動
 ```bash
-hugo server -D
+hugo server -DF
 ```
+
+`-D`オプションでdraft(下書き)状態の記事、`-F`オプションでfuture(未来)に公開される記事の生成がそれぞれ有効化されています。
