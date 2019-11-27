@@ -7,7 +7,7 @@
 毎日**深夜0時1分**に定期ビルドしていますので、`date`を`YYYY-MM-DDT00:00:00+09:00`に設定しておけばYYYY年MM月DD日に公開する記事を予め仕込んでおくことができます。
 
 ## Syntax Highlighting
-markdownのcode fence(```から始まるやつ)に言語名を指定しておくことで、ウェブサイト上でシンタックスハイライトをかけることができます。対応言語一覧は[こちら](https://user-images.githubusercontent.com/8509057/69619815-91216f80-107f-11ea-98e3-49c07e3fca6a.png)。
+markdownのcode fence(```から始まるやつ)に言語名を指定しておくことで、ウェブサイト上でシンタックスハイライトをかけることができます。対応言語一覧は[こちら](https://gohugo.io/content-management/syntax-highlighting/#list-of-chroma-highlighting-languages)。
 
 ### example
 *markdown*
